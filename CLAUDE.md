@@ -28,7 +28,7 @@ There is no backend. Accounts, chat, videos, and applications run session-only i
 - **Adjust to the device:** runtime feature detection and progressive enhancement — WebGL2 → WebGL1 → CSS fallback; camera features fall back gracefully; auto quality scaling; honor reduced-motion and low-power signals.
 - **Lane separation:** God's Eye is its own lane. Member-to-admin talk is "via HIIYAH" by name; no Excalibur train material in here.
 - **One-picture rule:** visuals blend into one seamless picture — matched lighting, perspective, color, shadows. Logos merge into the design with no visible outlines or background-box edges.
-- **Cross-app sidebar:** every app in this family (Excalibur Line, FinSwap, HIIYAH, Dominion Network, PMI God's Eye) carries a sidebar linking to all the others. Keep it intact and uniform.
+- **Connections placement (Jay, 2026-12-06 — supersedes the old cross-app sidebar rule):** app-to-app connection features and verbiage stay DISCREET — no sidebar app cards, no connected-apps promotion, no banners. Other family apps are reached only from one small "Connections" link in the footer by the All Rights Reserved line, opening a dedicated Connections page. Keep it that way; do not re-add a cross-app sidebar.
 - **Credit:** the line "Created by OPS' Broker" / "Shared by OPS' Broker" stays in the files. Do not remove it, do not add any other creator name.
 - **Honesty:** never present demo accounts, chat, videos, applications, or the fee payment as live server-backed functionality. Age-appropriateness matters here — the audience starts at 13.
 
