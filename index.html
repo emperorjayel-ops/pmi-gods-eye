@@ -7,6 +7,19 @@
 <meta name="author" content="Created by OPS' Broker" />
 <meta name="description" content="PMI God's Eye — pmigodseye.genesis. Interactive member app pulled from Jay's GitHub Gods-Eye-2: live world view, member videos, HIIYAH member-to-admin talk, $20,000 scholarship & Excalibur test application, and a separate administrator back office. Demo: accounts, chat, videos and applications run in this session only." />
 <link rel="icon" href="data:," />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="data:image/png;base64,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" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="PMI God's Eye" />
+<meta name="theme-color" content="#0a0d13" />
+<style>
+.ops-install-card{border:1px solid rgba(140,140,140,.4);border-radius:14px;padding:16px 18px;margin:14px 0;text-align:left}
+.ops-install-current{outline:2px solid #c9a227;outline-offset:2px}
+.ops-install-btn{font:inherit;font-weight:700;padding:12px 22px;border-radius:999px;border:0;background:#c9a227;color:#14100a;cursor:pointer;margin:4px 0 10px}
+.ops-install-note{opacity:.78;font-size:.93em}
+</style>
 <title>PMI God's Eye — pmigodseye.genesis</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -215,6 +228,7 @@
       <a href="#/backoffice">Back Office (Admin)</a>
       <a href="#/opensource">GitHub &amp; Open Source</a>
       <a href="#/report">Report a Problem</a>
+        <a href="#/install">Install the App</a>
       <a href="#/clear-magic-mall">Clear Magic Mall</a>
     </nav>
 </aside>
@@ -694,6 +708,37 @@
         <div class="kv"><span class="k">OpenEUICC / EasyEUICC (GPLv3) — in Gods-Eye-2</span><span class="v">The eSIM LPA code inside the Gods-Eye-2 repo</span></div>
         <p class="small" style="margin-top:10px">Every feature above runs in this page right now — map, video adding and playback, member/admin accounts, HIIYAH text talk, scholarship application, and the back office queues. What is <b style="color:var(--text)">not</b> claimed: live HIIYAH calling and live Bitcoin payment — both wait on real service connections and are labeled where they appear.</p>
       </div>
+    </div>
+  </section>
+
+
+  <!-- ============ INSTALL ============ -->
+  <section id="install" class="page-view" data-page="install">
+    <div class="sec-head"><h2>Install PMI God's Eye</h2><span class="tag">On your phone today</span></div>
+    <div class="card">
+      <p>PMI God's Eye installs straight from the web today — no store account needed. Add it to your home screen and it gets its own icon and opens full-screen, like a store app. This installs the PMI God's Eye web app today; the Apple App Store listing comes later.</p>
+      <div class="ops-install-card" data-platform="ios">
+        <h3>iPhone &amp; iPad — use Safari</h3>
+        <ol>
+          <li>Open this page in <b>Safari</b> (this step only works in Safari).</li>
+          <li>Tap the <b>Share</b> button — the square with an arrow pointing up.</li>
+          <li>Scroll the share sheet and tap <b>“Add to Home Screen.”</b></li>
+          <li>Tap <b>Add</b> in the top-right corner.</li>
+        </ol>
+        <p>Done — the PMI God's Eye icon now sits on your home screen. Tap it any time and PMI God's Eye opens full-screen, just like an app from the store.</p>
+      </div>
+      <div class="ops-install-card" data-platform="android">
+        <h3>Android — use Chrome</h3>
+        <p><button type="button" class="ops-install-btn">Install PMI God's Eye</button></p>
+        <p class="ops-install-hint" hidden>If no install prompt appears, use the Chrome menu steps below — they do the same job.</p>
+        <ol>
+          <li>Open this page in <b>Chrome</b>.</li>
+          <li>Tap the <b>⋮ menu</b> in the top-right corner.</li>
+          <li>Tap <b>“Install app”</b> (or “Add to Home screen”), then confirm <b>Install</b>.</li>
+        </ol>
+        <p>Or get the Android app from the store: <a href="https://play.google.com/store/apps/details?id=com.omnipresentsolutions.godseye" target="_blank" rel="noopener">Open PMI God's Eye on Google Play</a>.</p>
+      </div>
+      <p class="ops-install-note">Honest note: this installs the PMI God's Eye web app today. The Apple App Store listing is not live yet — when it is, this page will link to it.</p>
     </div>
   </section>
 
@@ -1239,6 +1284,26 @@ $("reportForm").addEventListener("submit",function(e){
 /* ---------- Init ---------- */
 renderVideos(); renderChat(); renderAdminApps(); updateStats();
 showPage(routeFromHash());
+})();
+</script>
+
+<script>
+(function(){
+  var deferredPrompt=null;
+  window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferredPrompt=e;});
+  document.addEventListener('click',function(ev){
+    var b=ev.target&&ev.target.closest?ev.target.closest('.ops-install-btn'):null;
+    if(!b)return;
+    if(deferredPrompt){deferredPrompt.prompt();deferredPrompt.userChoice.then(function(){deferredPrompt=null;});}
+    else{var h=document.querySelector('.ops-install-hint');if(h)h.hidden=false;}
+  });
+  var ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+  var card=document.querySelector(ios?'.ops-install-card[data-platform="ios"]':'.ops-install-card[data-platform="android"]');
+  if(card)card.classList.add('ops-install-current');
+  if(window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches){
+    var n=document.querySelector('.ops-install-note');
+    if(n)n.textContent='You are running the installed app right now — it is already on your home screen.';
+  }
 })();
 </script>
 </body>
