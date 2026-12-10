@@ -80,6 +80,25 @@
   /* Dedicated page views: exactly one page is visible at a time */
   .page-view{display:none}
   .page-view.active{display:block}
+  /* Benchmark rebuild 2026-12-09: persistent top nav + student dashboard + catalog */
+  .topnav{position:sticky;top:0;z-index:55;display:flex;align-items:center;flex-wrap:wrap;gap:6px;background:var(--bg2);border-bottom:1px solid var(--line-gold);padding:8px 14px}
+  .topnav a{text-decoration:none;color:var(--muted);font-weight:700;font-size:.95rem;padding:10px 14px;border-radius:999px;display:inline-flex;align-items:center;min-height:2.75rem;border:1px solid transparent}
+  .topnav a:hover,.topnav a:focus{color:#fff;border-color:var(--line)}
+  .topnav a.active{color:#0a0d13;background:var(--gold);border-color:var(--gold)}
+  .topnav .topnav-brand{color:#fff;font-family:"Cinzel",serif;font-size:1rem;margin-right:4px}
+  .topnav-more{position:relative;margin-left:auto}
+  .topnav-more summary{list-style:none;cursor:pointer;color:var(--gold-bright);font-weight:700;font-size:.95rem;padding:10px 14px;border:1px solid var(--line);border-radius:999px;min-height:2.75rem;display:inline-flex;align-items:center;background:var(--panel)}
+  .topnav-more summary::-webkit-details-marker{display:none}
+  .topnav-menu{position:absolute;right:0;top:calc(100% + 6px);background:var(--panel2);border:1px solid var(--line-gold);border-radius:12px;padding:8px;min-width:250px;z-index:70;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+  .topnav-menu a{display:flex;width:100%}
+  .progress{background:var(--bg);border:1px solid var(--line);border-radius:999px;height:14px;overflow:hidden;margin:10px 0 6px}
+  .progress-fill{background:var(--gold);height:100%;width:0;transition:width .3s ease}
+  .dash-steps{list-style:none;margin:14px 0 4px;padding:0}
+  .dash-steps li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line)}
+  .dash-steps li:first-child{border-top:none}
+  .step-state{flex:0 0 auto;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:4px 9px;border:1px solid var(--line);color:var(--faint);background:var(--panel2);white-space:nowrap;margin-top:2px}
+  .step-state.done{border-color:#33512c;color:var(--ok);background:#12240f}
+  .step-state.now{border-color:var(--line-gold);color:var(--gold-bright);background:#241d08}
   .page-home-link{display:inline-flex;align-items:center;min-height:2.25rem;margin-top:18px;color:var(--gold-bright);font-weight:700;font-size:.92rem;text-decoration:none;border:1px solid var(--line);background:var(--panel);padding:6px 13px;border-radius:999px}
   .page-home-link:hover,.page-home-link:focus{color:#0a0d13;background:var(--gold);border-color:var(--gold)}
   .side-nav a.active,nav.tabs a.active{color:#0a0d13;background:var(--gold);border-color:var(--gold)}
@@ -226,6 +245,29 @@ li p.uf-in:last-child{margin-bottom:0}
 
 <div class="demo-bar">INTERACTIVE DEMO &nbsp;·&nbsp; <span>Accounts, videos, HIIYAH talk, scholarship applications &amp; the back office all work in this session — nothing is saved when the page closes, and no live payment or telecom connection is attached yet</span></div>
 
+<nav class="topnav" aria-label="Main navigation">
+  <a class="topnav-brand" href="#/home">PMI God's Eye</a>
+  <a href="#/home">Home</a>
+  <a href="#/catalog">Catalog</a>
+  <a href="#/scholarship">Scholarship</a>
+  <a href="#/apply">Apply</a>
+  <a href="#/videos">Videos</a>
+  <details class="topnav-more">
+    <summary>More</summary>
+    <div class="topnav-menu">
+      <a href="#/worldview">God's Eye World View</a>
+      <a href="#/membership">Membership &amp; Logins</a>
+      <a href="#/hiyah">HIIYAH — Talk to Admin</a>
+      <a href="#/backoffice">Back Office (Admin)</a>
+      <a href="#/connected">Connections</a>
+      <a href="#/opensource">GitHub &amp; Open Source</a>
+      <a href="#/install">Install the App</a>
+      <a href="#/clear-magic-mall">Clear Magic Mall</a>
+      <a href="#/report">Report a Problem</a>
+    </div>
+  </details>
+</nav>
+
 <div class="layout">
 
   <aside class="sidebar" aria-label="Sections in this app">
@@ -237,6 +279,7 @@ li p.uf-in:last-child{margin-bottom:0}
     <div class="side-head">In This App</div>
     <nav class="side-nav">
       <a href="#/home">Home</a>
+      <a href="#/catalog">Catalog</a>
       <a href="#/worldview">God's Eye World View</a>
       <a href="#/videos">Video Library</a>
       <a href="#/membership">Membership &amp; Logins</a>
@@ -258,7 +301,9 @@ li p.uf-in:last-child{margin-bottom:0}
   <header class="hero" id="top">
     <div class="eyebrow">PMI God's Eye · Pulled from GitHub — Gods-Eye-2 · Interactive Member App</div>
     <h1 class="title">PMI <em>God's Eye</em></h1>
-    <p class="lede">God's Eye is the seeing arm of the whole operation — <strong>one world view over Fort Valley, the Academy, the Line, and the network</strong> — rebuilt from the <strong>Gods-Eye-2</strong> project on Jay's GitHub as a working, interactive app, not a static page. Members <strong>add their own videos</strong>, <strong>talk directly to administrators through HIIYAH</strong> from their membership account, and <strong>apply here for the $20,000 scholarship</strong> by taking the God's Eye test — the Excalibur test. Administrators run it all from a <strong>separate back office with its own login</strong>, with members and administrators kept on separate doors throughout.</p>
+    <p class="lede">God's Eye is the seeing arm of the whole operation — <strong>one world view over Fort Valley, the Academy, the Line, and the network</strong> — rebuilt from the <strong>Gods-Eye-2</strong> project on Jay's GitHub as a working, interactive app, not a static page.</p>
+    <p class="lede">Members <strong>add their own videos</strong>, <strong>talk directly to administrators through HIIYAH</strong> from their membership account, and <strong>apply here for the $20,000 scholarship</strong> by taking the God's Eye test — the Excalibur test.</p>
+    <p class="lede">Administrators run it all from a <strong>separate back office with its own login</strong>, with members and administrators kept on separate doors throughout.</p>
     <div class="hero-meta">
       <span class="chip demo">INTERACTIVE DEMO — SESSION ONLY</span>
       <span class="chip"><b>Front domain</b>&nbsp; pmigodseye.genesis</span>
@@ -290,18 +335,34 @@ li p.uf-in:last-child{margin-bottom:0}
       <p>The Eye over the whole network: Fort Valley headquarters, the school and Academy being built, Dominion Network in the Bahamas, and the Las Vegas connection — all watched from one place.</p>
     </div>
 
-    <nav class="tabs" aria-label="Jump to a section">
-      <a href="#/worldview">World View</a>
-      <a href="#/videos">Videos</a>
-      <a href="#/membership">Logins</a>
-      <a href="#/hiyah">HIIYAH Talk</a>
-      <a href="#/scholarship">Scholarship</a>
-      <a href="#/backoffice">Back Office</a>
-    </nav>
   </header>
 
-    <div class="sec-head" style="margin-top:26px"><h2>Explore God's Eye</h2><span class="tag">Every link opens its own page</span></div>
-    <p class="sec-intro">Each part of God's Eye has its own page.</p><p class="sec-intro">Pick one and you land on a page for that topic alone — the map, the videos, the membership doors, the scholarship, the application, and the back office each stand on their own.</p>
+    <div class="sec-head" style="margin-top:26px"><h2>My Dashboard</h2><span class="tag">Student dashboard</span></div>
+    <p class="sec-intro">Your scholarship course and where you stand on it — <strong>the way an online school shows it</strong>: one course card, your steps, and what is done.</p>
+    <div class="card dash-course">
+      <h3>Scholarship &amp; Academy — $20,000 Scholarship</h3>
+      <p id="dashStatus">Not started — your first step is the application.</p>
+      <div class="progress" role="progressbar" id="dashBar" aria-label="Scholarship steps progress" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0"><div class="progress-fill" id="dashFill"></div></div>
+      <p class="small" id="dashCount">0 of 4 steps complete</p>
+      <ol class="dash-steps">
+        <li><span class="step-state" data-dash-step="0">Not started</span><span><b>Apply on this app</b> — fill in the application on the Apply page. It takes two minutes.</span></li>
+        <li><span class="step-state" data-dash-step="1">Not started</span><span><b>Pay the $50 application fee in Bitcoin</b> — the fee is the price of taking the God's Eye test.</span></li>
+        <li><span class="step-state" data-dash-step="2">Not started</span><span><b>Take the Excalibur test</b> — activate the device with your left hand or your right hand.</span></li>
+        <li><span class="step-state" data-dash-step="3">Not started</span><span><b>The $20,000 scholarship</b> — awarded to applicants who can activate the device.</span></li>
+      </ol>
+      <div class="btn-row"><a class="btn" href="#/apply">Open the Application page</a><a class="btn secondary" href="#/scholarship">Open the Scholarship page</a></div>
+    </div>
+    <div class="grid" style="margin-top:14px">
+      <div class="card page-card"><h3>My Membership</h3><p id="dashMember">You are browsing as a guest. Sign in or sign up on the Membership page.</p><a class="btn" href="#/membership">Open the Membership page</a></div>
+      <div class="card page-card"><h3>Catalog — Every Page</h3><p>Every part of God's Eye has its own page. Pick one in the Catalog and you land on a page for that topic alone.</p><a class="btn" href="#/catalog">Open the Catalog page</a></div>
+    </div>
+  </div>
+
+  <!-- ============ CATALOG ============ -->
+  <section id="catalog" class="page-view" data-page="catalog">
+    <div class="sec-head"><h2>Catalog</h2><span class="tag">Every link opens its own page</span></div>
+    <p class="sec-intro">Each part of God's Eye has its own page.</p>
+    <p class="sec-intro">Pick one and you land on a page for that topic alone — the map, the videos, the membership doors, the scholarship, the application, and the back office each stand on their own.</p>
     <div class="grid3">
       <div class="card page-card"><h3>God's Eye World View</h3><p>A live interactive map of the network's places — Fort Valley home ground, the School and Academy, the Bahamas, and Las Vegas.</p><p>Pan it, zoom it, and tap a place to fly there.</p><a class="btn" href="#/worldview">Open the World View page</a></div>
       <div class="card page-card"><h3>Video Library</h3><p>Members add videos and they play right in the library — a YouTube or Vimeo link, a direct video file, or a file from your device.</p><a class="btn" href="#/videos">Open the Video Library page</a></div>
@@ -314,7 +375,7 @@ li p.uf-in:last-child{margin-bottom:0}
       <div class="card page-card"><h3>Clear Magic Mall</h3><p>A marketplace where member sellers bring the products and services and ship them themselves.</p><a class="btn" href="#/clear-magic-mall">Open the Mall page</a></div>
       <div class="card page-card"><h3>Report a Problem</h3><p>Something broken? Send a report from its own page — it is prepared as an email and queued for review.</p><a class="btn" href="#/report">Open the Report page</a></div>
     </div>
-  </div>
+  </section>
 
   <section id="clear-magic-mall" class="page-view" data-page="clear-magic-mall">
     <div class="sec-head"><h2>Clear Magic Mall</h2><span class="connect-badge">Now open</span></div>
@@ -801,6 +862,7 @@ li p.uf-in:last-child{margin-bottom:0}
       <a href="#/report">Report a Problem</a> ·
       <a href="#/connected">Connections</a>
     </nav>
+    <p>Honorable Jay Ladon Dickey Sr. EL · Created by OPS' Broker</p>
     <p class="credit">Created by OPS' Broker · Shared by OPS' Broker</p>
     <p>PMI God's Eye · pmigodseye.genesis · Signed: Broker AI</p>
     <p>© 2026 Omni-Present Solutions, Inc. · All rights reserved</p>
@@ -875,6 +937,7 @@ function showPage(name){
     a.classList.toggle("active", a.getAttribute("href")==="#/"+name);
   });
   window.scrollTo(0,0);
+  if(name==="home" && typeof renderDashboard==="function"){ renderDashboard(); }
   if(name==="worldview"){
     if(!mapInited){ mapInited=true; initMap(); }
     else if(map){ setTimeout(function(){ map.invalidateSize(); },60); }
@@ -899,6 +962,43 @@ backToTopBtn.addEventListener("click",function(){
   var reduce=window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   window.scrollTo({top:0, behavior: reduce? "auto":"smooth"});
 });
+
+
+/* ---------- Student dashboard (Home): course card progress from session state ---------- */
+function renderDashboard(){
+  var fill=$("dashFill"); if(!fill) return;
+  var app=null;
+  for(var i=0;i<state.applications.length;i++){ app=state.applications[i]; }
+  var applied=!!app;
+  var fee=applied && !!(app.tx && String(app.tx).trim());
+  var awarded=applied && !!app.status && app.status.indexOf("Awarded")===0;
+  var states=["Not started","Not started","Not started","Not started"];
+  if(applied){
+    states[0]="Completed \u2713";
+    states[1]=fee? "Completed \u2713" : "In progress";
+    states[2]=awarded? "Completed \u2713" : "With administration";
+    states[3]=awarded? "Completed \u2713" : "Not started";
+  }
+  var done=0;
+  Array.prototype.forEach.call(document.querySelectorAll("[data-dash-step]"),function(el){
+    var s=states[Number(el.getAttribute("data-dash-step"))]||"Not started";
+    if(s.indexOf("Completed")===0) done++;
+    el.textContent=s;
+    el.className="step-state"+(s.indexOf("Completed")===0? " done" : (s==="Not started"? "" : " now"));
+  });
+  fill.style.width=(done*25)+"%";
+  var bar=$("dashBar"); if(bar) bar.setAttribute("aria-valuenow",String(done));
+  var dc=$("dashCount"); if(dc) dc.textContent=done+" of 4 steps complete";
+  var ds=$("dashStatus");
+  if(ds) ds.textContent= awarded? "Awarded \u2014 on the Excalibur test list."
+    : applied? (fee? "Application in \u2014 fee logged. Awards are decided by administration in the Back Office."
+                    : "Application in \u2014 the $50 Bitcoin test fee is still to log on the Apply page.")
+    : "Not started \u2014 your first step is the application.";
+  var dm=$("dashMember");
+  if(dm) dm.textContent= state.session && state.session.member
+    ? ("Signed in as "+state.session.member.name+" \u2014 your videos, HIIYAH talk, and application ride on this account.")
+    : "You are browsing as a guest. Sign in or sign up on the Membership page.";
+}
 
 /* ---------- WORLD VIEW (Leaflet) ---------- */
 var PLACES=[
@@ -1379,6 +1479,13 @@ if(window.MutationObserver){
   if(document.body)mo.observe(document.body,{childList:true,subtree:true});
 }
 })();
+</script>
+<script>
+document.addEventListener("click",function(e){
+  var d=document.querySelector(".topnav-more"); if(!d) return;
+  var t=e.target;
+  if(t && t.closest && t.closest('a[href^="#/"]')){ d.removeAttribute("open"); }
+});
 </script>
 </body>
 </html>
