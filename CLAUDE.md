@@ -6,7 +6,7 @@ Created by OPS' Broker
 
 **PMI God's Eye** — the interactive member app of OMNI-PRESENT SOLUTIONS, INC carrying the God's Eye scholarship program: the scholarship application and program information (the school being built, the Academy, certification — people get certified and can certify others), the God's Eye / Excalibur test, a World View map, member-added videos, member-to-admin talk via HIIYAH, and a back office with separate member and administrator logins (administrator access for the owner). Owner: Honorable Jay Ladon Dickey Sr. EL.
 
-Front domain: **pmigodseye.genesis**. Google Play package: `com.omnipresentsolutions.godseye`. Play target age starts at **13** (13–15, 16–17, 18+) — set by the owner's instruction; the other apps in this family are 18+.
+Front domain: **emperorjayel-ops.github.io/pmi-gods-eye**. Google Play package: `com.omnipresentsolutions.godseye`. Play target age starts at **13** (13–15, 16–17, 18+) — set by the owner's instruction; the other apps in this family are 18+.
 
 ## Tech in this folder
 
