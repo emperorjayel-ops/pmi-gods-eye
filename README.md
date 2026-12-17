@@ -2,7 +2,7 @@
 
 PMI God's Eye app — self-contained web build (`index.html`), exported from the live app on 2026-11-23.
 
-Front domain: pmigodseye.genesis
+Front domain: emperorjayel-ops.github.io/pmi-gods-eye
 
 Navigation (updated 2026-12-06): the app is organized as dedicated pages in the single
 HTML file — Home, World View, Video Library, Membership & Logins, HIIYAH Talk,
