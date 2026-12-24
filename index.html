@@ -46,8 +46,8 @@
   aside.sidebar{flex:0 0 var(--side-w);width:var(--side-w);position:sticky;top:42px;max-height:calc(100vh - 42px);overflow-y:auto;background:var(--bg2);border-right:1px solid var(--line);padding:20px 16px 28px}
   .side-title{font-family:"Cinzel",serif;font-size:1.05rem;color:#fff;margin-bottom:4px}
   .side-sub{font-size:.82rem;color:var(--faint);margin-bottom:16px}
-  .side-head{font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:18px 0 8px}
-  .connect-badge{flex:0 0 auto;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:3px 7px;border:1px solid var(--line-gold);color:var(--gold-bright);background:#241d08;white-space:nowrap}
+  .side-head{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:18px 0 8px}
+  .connect-badge{flex:0 0 auto;font-size:.64rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:3px 7px;border:1px solid var(--line-gold);color:var(--gold-bright);background:#241d08;white-space:nowrap}
   .connect-badge.live{border-color:#33512c;color:var(--ok);background:#12240f}
   .connect-badge.demo{border-color:var(--line);color:var(--faint);background:var(--panel2)}
   .side-nav a{display:block;text-decoration:none;color:var(--muted);padding:7px 8px;border-radius:8px;font-size:.94rem;font-weight:600;min-height:2.25rem}
@@ -117,7 +117,7 @@
   textarea{min-height:84px;resize:vertical}
   input:focus,select:focus,textarea:focus{outline:2px solid var(--gold-dim);outline-offset:1px}
   .field-help{font-size:.85rem;color:var(--faint);margin-top:5px}
-  .pill{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:2px 8px;margin-left:8px;vertical-align:middle}
+  .pill{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:2px 8px;margin-left:8px;vertical-align:middle}
   .pill.demo{background:#2a2107;color:var(--gold-bright);border:1px solid var(--line-gold)}
   .pill.stub{background:var(--panel2);color:var(--faint);border:1px solid var(--line)}
   .pill.ok{background:#12240f;color:var(--ok);border:1px solid #33512c}
@@ -149,7 +149,7 @@
   .place{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 14px;cursor:pointer;text-align:left;color:var(--text);font:inherit;width:100%}
   .place:hover,.place:focus{border-color:var(--gold-dim)}
   .place b{color:#fff;display:block}
-  .place .pt{font-size:.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+  .place .pt{font-size:.74rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
   .place p{margin:4px 0 0;color:var(--muted);font-size:.9rem}
   /* Video */
   .video-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
@@ -172,11 +172,11 @@
   .chat-msg.me{margin-left:auto;text-align:right}
   .chat-msg.me .who{color:#fff}
   .chat-msg.me .what{background:#241d08;border-color:var(--line-gold);text-align:left}
-  .chat-msg .when{font-size:.75rem;color:var(--faint);margin-top:2px}
+  .chat-msg .when{font-size:.72rem;color:var(--faint);margin-top:2px}
   .cam-box{background:#000;border:1px solid var(--line);border-radius:12px;overflow:hidden;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;position:relative}
   .cam-box video{width:100%;height:100%;object-fit:cover;display:none}
   .cam-box .placeholder{color:var(--faint);text-align:center;padding:16px;font-size:.94rem}
-  .cam-tag{position:absolute;top:10px;left:10px;background:rgba(10,13,19,.85);border:1px solid var(--line-gold);color:var(--gold-bright);font-size:.75rem;font-weight:700;letter-spacing:.08em;padding:3px 9px;border-radius:999px;z-index:2}
+  .cam-tag{position:absolute;top:10px;left:10px;background:rgba(10,13,19,.85);border:1px solid var(--line-gold);color:var(--gold-bright);font-size:.72rem;font-weight:700;letter-spacing:.08em;padding:3px 9px;border-radius:999px;z-index:2}
   /* Queues */
   .queue-item{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;background:var(--bg)}
   .queue-item b{color:#fff}
@@ -231,13 +231,111 @@
 <meta name="twitter:title" content="PMI God's Eye | Scholarship Program, Training, Test &amp; Member App" />
 <meta name="twitter:description" content="PMI God's Eye is the member app for the God's Eye scholarship program: learn how the device works, apply for the scholarship, prepare for the God's Eye / Excalibur test, share member videos and message the admin team. Demo build — accounts and applications run in this session only." />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "PMI God's Eye", "description": "PMI God's Eye is the member app for the God's Eye scholarship program: learn how the device works, apply for the scholarship, prepare for the God's Eye / Excalibur test, share member videos and message the admin team. Demo build \u2014 accounts and applications run in this session only.", "applicationCategory": "EducationApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Omni-Present Solutions, Inc."}, "url": "https://emperorjayel-ops.github.io/pmi-gods-eye/"}</script>
-<style> /* =====================================================================    PMI God's Eye — phone sizing fixes (audit Dec 22, 2026)    HOW TO APPLY: add this whole block as a NEW <style> element at the very    end of <head> in index.html, AFTER all existing <style> blocks.    Sizing/spacing only.    ===================================================================== */  /* Section tab links carry min-height:2.25rem (36px) in the base CSS and    measured 37px — raise to the 44px tap standard (2.75rem). */ nav.tabs a{min-height:2.75rem}</style></head>
+
+<style>
+/* Sign-up gate (directed addition) */
+.gate-overlay{position:fixed;inset:0;z-index:9000;background:rgba(6,8,12,.94);display:flex;align-items:flex-start;justify-content:center;overflow-y:auto;padding:22px 14px}
+.gate-card{max-width:520px;width:100%;margin:auto}
+.gate-card h2{font-size:1.5rem;color:#fff;margin-bottom:8px}
+.gate-switch{margin-top:12px;font-size:.92rem;color:var(--muted)}
+body.gate-locked{overflow:hidden}
+@media(max-width:520px){
+  body{overflow-x:hidden}
+  img,svg,video,iframe{max-width:100%}
+  .wrap{padding:0 12px 44px}
+  .side-nav a{min-height:44px;display:flex;align-items:center}
+  nav.tabs{top:0}
+  nav.tabs a{min-height:44px}
+  .btn,.btn.small{min-height:44px}
+  .demo-bar{font-size:.8rem;padding:8px 10px}
+  header.hero{padding-top:22px}
+  section{margin-top:26px}
+}
+</style>
+</head>
 <body>
 
+<div id="gate" class="gate-overlay" hidden>
+  <div class="card gate-card">
+    <div class="eyebrow">PMI God's Eye · Member Access</div>
+    <h2>Sign in to PMI God's Eye</h2>
+    <p class="sec-intro">A free account is required to use PMI God's Eye. Sign in, or create your free account below. Your account is stored on this device only.</p>
+    <form id="gateInForm" autocomplete="off">
+      <label for="gateInEmail">Email</label>
+      <input type="email" id="gateInEmail" placeholder="you@example.com" required />
+      <label for="gateInPass">Password</label>
+      <input type="password" id="gateInPass" placeholder="Your password" required />
+      <div class="btn-row"><button class="btn" type="submit">Sign In</button></div>
+      <p class="status" id="gateInMsg" aria-live="polite"></p>
+    </form>
+    <p class="gate-switch">New to PMI God's Eye? <a href="#" id="gateShowUp">Create your free account</a></p>
+    <form id="gateUpForm" autocomplete="off" hidden>
+      <h3 style="color:#fff;margin:16px 0 4px">Sign Up — create your free account</h3>
+      <label for="gateUpName">Name</label>
+      <input type="text" id="gateUpName" placeholder="Full name" required />
+      <label for="gateUpEmail">Email</label>
+      <input type="email" id="gateUpEmail" placeholder="you@example.com" required />
+      <label for="gateUpPass">Password (at least 6 characters)</label>
+      <input type="password" id="gateUpPass" placeholder="Choose a password" required />
+      <label for="gateUpPlan">Plan</label>
+      <select id="gateUpPlan">
+        <option value="free">Free Member</option>
+        <option value="app-access">App Access — $1.99</option>
+      </select>
+      <div class="btn-row"><button class="btn" type="submit">Create Free Account</button></div>
+      <p class="status" id="gateUpMsg" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
+<script>
+(function(){
+"use strict";
+var ACCT="pmiGodseye.account", SESS="pmiGodseye.session";
+function h(s){var x=0,str="godseye::"+s;for(var i=0;i<str.length;i++){x=((x<<5)-x+str.charCodeAt(i))|0;}return "h"+x;}
+function get(k){try{var v=localStorage.getItem(k);return v?JSON.parse(v):null;}catch(e){return null;}}
+function set(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
+var gate=document.getElementById("gate");
+function openApp(){ if(gate) gate.hidden=true; document.body.classList.remove("gate-locked"); }
+function closeApp(){ if(gate) gate.hidden=false; document.body.classList.add("gate-locked"); }
+if(get(SESS)){ openApp(); } else { closeApp(); }
+function msg(id,t,err){var el=document.getElementById(id);if(el){el.textContent=t;el.className="status"+(err?" err":"");}}
+var showUp=document.getElementById("gateShowUp");
+if(showUp) showUp.addEventListener("click",function(e){e.preventDefault();document.getElementById("gateUpForm").hidden=false;});
+var up=document.getElementById("gateUpForm");
+if(up) up.addEventListener("submit",function(e){
+  e.preventDefault();
+  var name=document.getElementById("gateUpName").value.trim(),
+      email=document.getElementById("gateUpEmail").value.trim().toLowerCase(),
+      pw=document.getElementById("gateUpPass").value,
+      plan=document.getElementById("gateUpPlan").value;
+  if(!name||!email||pw.length<6){ msg("gateUpMsg","Enter your name, email, and a password of at least 6 characters.",true); return; }
+  set(ACCT,{name:name,email:email,hash:h(pw),plan:plan});
+  set(SESS,{email:email,name:name});
+  msg("gateUpMsg","Account created — welcome, "+name+".");
+  openApp();
+});
+var inf=document.getElementById("gateInForm");
+if(inf) inf.addEventListener("submit",function(e){
+  e.preventDefault();
+  var email=document.getElementById("gateInEmail").value.trim().toLowerCase(),
+      pw=document.getElementById("gateInPass").value;
+  var a=get(ACCT);
+  if(a && a.email===email && a.hash===h(pw)){ set(SESS,{email:email,name:a.name}); openApp(); return; }
+  if(email==="member@demo.local" && pw==="EyeDemo2027"){ set(SESS,{email:email,name:"Demo Member"}); openApp(); return; }
+  msg("gateInMsg", a? "That email and password do not match the account on this device." : "No account on this device yet — create your free account below.", true);
+});
+var out=document.getElementById("gateSignOut");
+if(out) out.addEventListener("click",function(e){
+  e.preventDefault();
+  try{localStorage.removeItem(SESS);}catch(err){}
+  if(location.pathname.indexOf("index.html")>-1 || /\/$/.test(location.pathname)){ closeApp(); window.scrollTo(0,0); }
+  else{ location.href="index.html"; }
+});
+})();
+</script>
 <div class="demo-bar">INTERACTIVE DEMO &nbsp;·&nbsp; <span>Accounts, videos, HIIYAH talk, scholarship applications &amp; the back office all work in this session — nothing is saved when the page closes, and no live payment or telecom connection is attached yet</span></div>
 
 <div class="layout">
-
   <aside class="sidebar" aria-label="Sections in this app">
     <div class="side-title">PMI God's Eye</div>
     <div class="side-sub">pmigodseye.genesis · Interactive demo · Session only</div>
@@ -246,32 +344,32 @@
 
     <div class="side-head">In This App</div>
     <nav class="side-nav">
-      <a href="#/home">Home</a>
-      <a href="#/worldview">God's Eye World View</a>
-      <a href="#/videos">Video Library</a>
-      <a href="#/membership">Membership &amp; Logins</a>
-      <a href="#/hiyah">HIIYAH — Talk to Admin</a>
-      <a href="#/scholarship">Scholarship &amp; Academy</a>
-      <a href="#/apply">Apply — Scholarship</a>
-      <a href="#/agreement">Member Agreement</a>
-      <a href="#/backoffice">Back Office (Admin)</a>
-      <a href="#/opensource">GitHub &amp; Open Source</a>
-      <a href="#/report">Report a Problem</a>
-        <a href="#/install">Install the App</a>
+      <a href="index.html">Home</a>
+      <a href="worldview.html">God's Eye World View</a>
+      <a href="videos.html">Video Library</a>
+      <a href="membership.html">Membership &amp; Logins</a>
+      <a href="hiyah.html">HIIYAH — Talk to Admin</a>
+      <a href="scholarship.html">Scholarship &amp; Academy</a>
+      <a href="apply.html">Apply — Scholarship</a>
+      <a href="agreement.html">Member Agreement</a>
+      <a href="backoffice.html">Back Office (Admin)</a>
+      <a href="opensource.html">GitHub &amp; Open Source</a>
+      <a href="report.html">Report a Problem</a>
+        <a href="install.html">Install the App</a>
+      <a href="#" id="gateSignOut">Sign Out</a>
     </nav>
 </aside>
 
   <main>
   <div class="wrap">
-
   <div class="page-view active" data-page="home" id="page-home">
   <header class="hero" id="top">
     <div class="eyebrow">PMI God's Eye · Interactive Member App</div>
     <h1 class="title">See the whole network. <em>Earn the scholarship.</em></h1>
     <p class="lede">PMI God's Eye is the member app built around one remarkable device and one remarkable opportunity. Watch the network from <strong>one live world view</strong> — Fort Valley, the Academy, the Line, and beyond. Share your own videos in the <strong>member library</strong>, talk <strong>directly to the administrators through HIIYAH</strong>, and <strong>apply for the $20,000 God's Eye scholarship</strong> by taking the God's Eye test — the Excalibur test: activate the device with your left or right hand and the scholarship is yours to earn. Membership is free to start, and members and administrators each have their own separate door.</p>
     <div class="hero-cta">
-      <a class="btn big" href="#/membership">Join God's Eye — Create Your Member Account</a>
-      <a class="btn secondary big" href="#/apply">Apply for the $20,000 Scholarship</a>
+      <a class="btn big" href="membership.html">Join God's Eye — Create Your Member Account</a>
+      <a class="btn secondary big" href="apply.html">Apply for the $20,000 Scholarship</a>
     </div>
     <div class="hero-meta">
       <span class="chip demo">INTERACTIVE DEMO — SESSION ONLY</span>
@@ -304,12 +402,12 @@
     </div>
 
     <nav class="tabs" aria-label="Jump to a section">
-      <a href="#/worldview">World View</a>
-      <a href="#/videos">Videos</a>
-      <a href="#/membership">Logins</a>
-      <a href="#/hiyah">HIIYAH Talk</a>
-      <a href="#/scholarship">Scholarship</a>
-      <a href="#/backoffice">Back Office</a>
+      <a href="worldview.html">World View</a>
+      <a href="videos.html">Videos</a>
+      <a href="membership.html">Logins</a>
+      <a href="hiyah.html">HIIYAH Talk</a>
+      <a href="scholarship.html">Scholarship</a>
+      <a href="backoffice.html">Back Office</a>
     </nav>
   </header>
 
@@ -321,522 +419,31 @@
     <div class="sec-head" style="margin-top:26px"><h2>Explore God's Eye</h2><span class="tag">Every link opens its own page</span></div>
     <p class="sec-intro">Each part of God's Eye has its own page. Pick one and you land on a page for that topic alone — the map, the videos, the membership doors, the scholarship, the application, and the back office each stand on their own.</p>
     <div class="grid3">
-      <div class="card page-card"><h3>God's Eye World View</h3><p>A live interactive map of the network's places — Fort Valley home ground, the School and Academy, the Bahamas, and Las Vegas. Pan it, zoom it, and tap a place to fly there.</p><a class="btn" href="#/worldview">Open the World View page</a></div>
-      <div class="card page-card"><h3>Video Library</h3><p>Members add videos and they play right in the library — a YouTube or Vimeo link, a direct video file, or a file from your device.</p><a class="btn" href="#/videos">Open the Video Library page</a></div>
-      <div class="card page-card"><h3>Membership &amp; Logins</h3><p>Two separate doors — a Member door and an Administrator door — plus sign-up. A member login cannot open the back office, and an administrator login is not a member account.</p><a class="btn" href="#/membership">Open the Membership page</a></div>
-      <div class="card page-card"><h3>HIIYAH — Talk to Admin</h3><p>The direct line between members and administrators, with a live chat thread and an on-device camera preview for video talk.</p><a class="btn" href="#/hiyah">Open the HIIYAH Talk page</a></div>
-      <div class="card page-card"><h3>Scholarship &amp; Academy</h3><p>The scholarship program, the school being built in Fort Valley, the Academy certification chain, and how the Excalibur test works.</p><a class="btn" href="#/scholarship">Open the Scholarship page</a></div>
-      <div class="card page-card"><h3>Apply — Scholarship</h3><p>The working application: your details, the Member Agreement at sign-up, your Bitcoin test-fee slip, and a copy of your application to keep.</p><a class="btn" href="#/apply">Open the Application page</a></div>
-      <div class="card page-card"><h3>Back Office</h3><p>The administration side — scholarship decisions, video review, the HIIYAH inbox, the member list, and admin invites. Administrators only, through the separate admin login.</p><a class="btn" href="#/backoffice">Open the Back Office page</a></div>
-      <div class="card page-card"><h3>GitHub &amp; Open Source</h3><p>What this app is built from: the Gods-Eye-2 project and the proven open-source code running each feature.</p><a class="btn" href="#/opensource">Open the Open Source page</a></div>
-      <div class="card page-card"><h3>Report a Problem</h3><p>Something broken? Send a report from its own page — it is prepared as an email and queued for review.</p><a class="btn" href="#/report">Open the Report page</a></div>
+      <div class="card page-card"><h3>God's Eye World View</h3><p>A live interactive map of the network's places — Fort Valley home ground, the School and Academy, the Bahamas, and Las Vegas. Pan it, zoom it, and tap a place to fly there.</p><a class="btn" href="worldview.html">Open the World View page</a></div>
+      <div class="card page-card"><h3>Video Library</h3><p>Members add videos and they play right in the library — a YouTube or Vimeo link, a direct video file, or a file from your device.</p><a class="btn" href="videos.html">Open the Video Library page</a></div>
+      <div class="card page-card"><h3>Membership &amp; Logins</h3><p>Two separate doors — a Member door and an Administrator door — plus sign-up. A member login cannot open the back office, and an administrator login is not a member account.</p><a class="btn" href="membership.html">Open the Membership page</a></div>
+      <div class="card page-card"><h3>HIIYAH — Talk to Admin</h3><p>The direct line between members and administrators, with a live chat thread and an on-device camera preview for video talk.</p><a class="btn" href="hiyah.html">Open the HIIYAH Talk page</a></div>
+      <div class="card page-card"><h3>Scholarship &amp; Academy</h3><p>The scholarship program, the school being built in Fort Valley, the Academy certification chain, and how the Excalibur test works.</p><a class="btn" href="scholarship.html">Open the Scholarship page</a></div>
+      <div class="card page-card"><h3>Apply — Scholarship</h3><p>The working application: your details, the Member Agreement at sign-up, your Bitcoin test-fee slip, and a copy of your application to keep.</p><a class="btn" href="apply.html">Open the Application page</a></div>
+      <div class="card page-card"><h3>Back Office</h3><p>The administration side — scholarship decisions, video review, the HIIYAH inbox, the member list, and admin invites. Administrators only, through the separate admin login.</p><a class="btn" href="backoffice.html">Open the Back Office page</a></div>
+      <div class="card page-card"><h3>GitHub &amp; Open Source</h3><p>What this app is built from: the Gods-Eye-2 project and the proven open-source code running each feature.</p><a class="btn" href="opensource.html">Open the Open Source page</a></div>
+      <div class="card page-card"><h3>Report a Problem</h3><p>Something broken? Send a report from its own page — it is prepared as an email and queued for review.</p><a class="btn" href="report.html">Open the Report page</a></div>
     </div>
   </div>
 
-  <!-- ============ WORLD VIEW ============ -->
-  <section id="worldview" class="page-view" data-page="worldview">
-    <div class="sec-head"><h2>God's Eye World View</h2><span class="tag">Interactive · Leaflet + OpenStreetMap</span></div>
-    <p class="sec-intro">A working world view built on <strong>Leaflet</strong>, the proven open-source mapping library, over <strong>OpenStreetMap</strong> — the same open-source approach as the God's Eye View projects on GitHub. Pan it, zoom it, switch the layers, and tap any place to see what the Eye sees there. The places on this page are the network's real points; the view itself is live map data, loaded fresh when the page opens.</p>
-
-    <div class="layer-row" role="group" aria-label="Map layers">
-      <button type="button" class="layer-btn active" data-layer="all">All places</button>
-      <button type="button" class="layer-btn" data-layer="home">Home ground — Georgia</button>
-      <button type="button" class="layer-btn" data-layer="network">The network</button>
-      <button type="button" class="layer-btn" data-layer="school">School &amp; Academy</button>
-    </div>
-
-    <div id="eyeMap" role="application" aria-label="Interactive God's Eye map"></div>
-    <p class="status" id="mapStatus" aria-live="polite"></p>
-
-    <div class="place-list" id="placeList"></div>
-
-    <div class="note-box"><strong>What the Eye watches:</strong> Fort Valley, Georgia is home ground — headquarters, the Factory, the school and the Academy, and the Excalibur Line running Fort Valley → School → Factory → Sky Hub. The network reaches to the Bahamas (Dominion Network with the CEO Network) and to Las Vegas (the Excalibur Line connection). Pick a place card on this page — or a pin on the map — and the Eye flies you there.</div>
-  </section>
-
-  <!-- ============ VIDEOS ============ -->
-  <section id="videos" class="page-view" data-page="videos">
-    <div class="sec-head"><h2>Video Library</h2><span class="tag">Members add videos</span></div>
-    <p class="sec-intro">Not a static gallery — <strong>members add videos right here</strong> and they play right here. Paste a YouTube or Vimeo link, a direct video file link (.mp4 / .webm), or choose a video file from your device. New videos appear in the library instantly for this session and land in the administrator's review queue in the Back Office.</p>
-
-    <div class="video-grid" id="videoGrid"></div>
-    <div class="empty-slot" id="videoEmpty">
-      <div class="slot-title">The library is open — be the first to add a video</div>
-      <p>Use the form on this page. Anything you add plays in this library for the rest of this session, credited to your member name.</p>
-    </div>
-
-    <div class="card" style="margin-top:16px">
-      <h3>Add a video</h3>
-      <form id="videoForm" autocomplete="off">
-        <label for="vidTitle">Video title</label>
-        <input type="text" id="vidTitle" placeholder="e.g. Fort Valley — the Line over Main Street" required />
-        <label for="vidUrl">Video link (YouTube, Vimeo, or a direct .mp4 / .webm link)</label>
-        <input type="text" id="vidUrl" placeholder="https://…" />
-        <label for="vidFile">…or choose a video file from your device</label>
-        <input type="file" id="vidFile" accept="video/*" />
-        <p class="field-help">A file you choose plays from your device for this session only — it is not uploaded anywhere. A link you paste is embedded from its own host.</p>
-        <label for="vidDesc">What is this video? (shown under it)</label>
-        <textarea id="vidDesc" placeholder="A line or two about what we're watching"></textarea>
-        <div class="btn-row">
-          <button class="btn" type="submit">Add to the library</button>
-          <button class="btn secondary" type="button" id="vidSample">Try it with a sample link</button>
-        </div>
-        <p class="status" id="vidMsg" aria-live="polite"></p>
-      </form>
-      <p class="small" style="color:var(--faint)">Posting as: <b id="vidAs" style="color:var(--gold-bright)">Guest (sign in to post as a member)</b>. Administrators can feature or remove any video from the Back Office.</p>
-    </div>
-  </section>
-
-  <!-- ============ MEMBERSHIP / LOGINS ============ -->
-  <section id="membership" class="page-view" data-page="membership">
-    <div class="sec-head"><h2>Membership &amp; Logins</h2><span class="tag">Two separate doors</span></div>
-    <p class="sec-intro">The same protocol as Excalibur Line and FinSwap: <strong>a Member door and an Administrator door, kept separate</strong>. A member login cannot open the back office, and an administrator login is not a member account. <strong>Administrator access is held separately</strong> — administrators join by an approved invite, generated in the Back Office. Passwords are checked as SHA-256 hashes in your browser, never kept in plain text, and every account here lives in memory for this session only.</p>
-
-    <div class="card" style="margin-bottom:14px">
-      <h3>All login info <span class="pill demo">Demo only</span></h3>
-      <div class="kv"><span class="k">Member — demo account</span><span class="v"><code>member@demo.local</code> · password <code>EyeDemo2027</code> → Member dashboard</span></div>
-      <div class="kv"><span class="k">Administrator — demo door</span><span class="v"><code>admin@demo.local</code> · password <code>AdminDemo2027</code> → Back Office</span></div>
-      <div class="kv"><span class="k">New member</span><span class="v">No shared password — create your own in Sign Up below</span></div>
-      <div class="kv"><span class="k">Approved administrator</span><span class="v">Invite code from administration — sign up as “Administrator (invited)”</span></div>
-      <p class="small">These demo passwords are printed here on purpose, for the demo only. The live app will never display passwords — members set their own, and administrators join by invite only.</p>
-    </div>
-
-    <div class="grid">
-      <div class="card">
-        <h3>Member Login</h3>
-        <form id="memberForm" autocomplete="off">
-          <label for="mEmail">Member email</label>
-          <input type="email" id="mEmail" placeholder="member@demo.local" required />
-          <label for="mPass">Password</label>
-          <input type="password" id="mPass" placeholder="Your member password" required />
-          <div class="btn-row"><button class="btn" type="submit">Sign in as Member</button></div>
-          <p class="status" id="mMsg" aria-live="polite"></p>
-        </form>
-        <div class="cred-box"><b>Demo member login:</b><br>Email: <code>member@demo.local</code><br>Password: <code>EyeDemo2027</code><br>Demo account — it holds no real data and no real funds.</div>
-      </div>
-
-      <div class="card">
-        <h3>Administrator Login</h3>
-        <form id="adminForm" autocomplete="off">
-          <label for="aEmail">Administrator email</label>
-          <input type="email" id="aEmail" placeholder="admin@demo.local" required />
-          <label for="aPass">Administrator password</label>
-          <input type="password" id="aPass" placeholder="Your administrator password" required />
-          <div class="btn-row"><button class="btn" type="submit">Sign in as Administrator</button></div>
-          <p class="status" id="aMsg" aria-live="polite"></p>
-        </form>
-        <div class="cred-box"><b>Demo administrator login:</b><br>Email: <code>admin@demo.local</code><br>Password: <code>AdminDemo2027</code><br>Separate role from members — opens the Back Office page.</div>
-      </div>
-    </div>
-
-    <div class="card hidden" id="memberDash" style="margin-top:14px">
-      <h3>Member Dashboard <span class="pill ok">Signed in</span></h3>
-      <p>Welcome, <b id="memberName" style="color:#fff">Member</b>. Everything here is your activity in this session.</p>
-      <div class="kv"><span class="k">Your videos in the library</span><span class="v" id="dashVideos">None yet — add one on the Videos page</span></div>
-      <div class="kv"><span class="k">Your HIIYAH messages to admin</span><span class="v" id="dashMsgs">None yet</span></div>
-      <div class="kv"><span class="k">Your scholarship application</span><span class="v" id="dashApp">Not started — apply on the Apply page</span></div>
-      <div class="btn-row">
-        <button class="btn secondary" type="button" data-route="hiyah">Talk to admin on HIIYAH</button>
-        <button class="btn secondary" type="button" data-route="apply">Scholarship application</button>
-        <button class="btn danger" type="button" id="memberOut">Sign out</button>
-      </div>
-    </div>
-
-    <div class="card" style="margin-top:14px">
-      <h3>Sign Up — create your account</h3>
-      <p>Before an account can be created, the <a href="#/agreement">Member Agreement</a> must be accepted on this device — it is presented at sign-up and carries the program's money terms. <span id="geAgrStateSignup"></span></p>
-      <form id="signupForm" autocomplete="off">
-        <div class="grid">
-          <div>
-            <label for="suName">Your name</label>
-            <input type="text" id="suName" placeholder="Full name" required />
-          </div>
-          <div>
-            <label for="suEmail">Email</label>
-            <input type="email" id="suEmail" placeholder="you@example.com" required />
-          </div>
-        </div>
-        <label for="suPass">Choose a password (at least 6 characters)</label>
-        <input type="password" id="suPass" placeholder="Choose a password" required />
-        <label for="suRole">Account type</label>
-        <select id="suRole">
-          <option value="member">Member</option>
-          <option value="admin">Administrator (invited)</option>
-        </select>
-        <div id="inviteWrap" class="hidden">
-          <label for="suInvite">Admin invite code</label>
-          <input type="text" id="suInvite" placeholder="Your admin invite code" />
-          <p class="field-help">Use the exact email the invite was sent to, plus this code. No code, no admin account — every administrator is individually approved.</p>
-        </div>
-        <div class="btn-row"><button class="btn" type="submit">Create account</button></div>
-        <p class="status" id="suMsg" aria-live="polite"></p>
-      </form>
-    </div>
-  </section>
-
-  <!-- ============ HIIYAH TALK ============ -->
-  <section id="hiyah" class="page-view" data-page="hiyah">
-    <div class="sec-head"><h2>HIIYAH — Talk to Administration</h2><span class="tag">Member ↔ Admin · Working chat</span></div>
-    <p class="sec-intro">From your membership account, inside this app, <strong>you talk directly to the administrators — through HIIYAH</strong>, the telecom app (the HIIYAH eSIM codebase is what lives in the Gods-Eye-2 GitHub repo). Type below and your message lands in the administrator's HIIYAH inbox in the Back Office; when an admin replies there, the reply appears right here in your thread. Try both sides: sign in as the demo member, send a message, then sign in as administrator and answer it from the Back Office page.</p>
-
-    <div class="grid">
-      <div class="card">
-        <h3>Your conversation <span class="pill ok" id="chatState">Live in this session</span></h3>
-        <p class="small" style="color:var(--faint);margin-top:0">Talking as: <b id="chatAs" style="color:var(--gold-bright)">Guest</b> — sign in as a member on the Membership page so admins know who they're talking to.</p>
-        <div class="chat-log" id="chatLog" aria-live="polite"></div>
-        <form id="chatForm" autocomplete="off" style="margin-top:12px">
-          <label for="chatInput">Message to administration</label>
-          <textarea id="chatInput" placeholder="Write to the God's Eye administrators…" required></textarea>
-          <div class="btn-row">
-            <button class="btn" type="submit">Send via HIIYAH</button>
-            <button class="btn secondary" type="button" id="chatQuick">Quick message: “Checking in”</button>
-          </div>
-          <p class="status" id="chatMsg" aria-live="polite"></p>
-        </form>
-      </div>
-
-      <div class="card">
-        <h3>HIIYAH video — see who you're talking to</h3>
-        <div class="cam-box">
-          <span class="cam-tag">HIIYAH · YOUR CAMERA</span>
-          <video id="camVideo" autoplay playsinline muted></video>
-          <div class="placeholder" id="camPlaceholder">Your camera is off.<br>Turn it on to preview yourself exactly as an administrator will see you on a HIIYAH video call.</div>
-        </div>
-        <div class="btn-row">
-          <button class="btn" type="button" id="camOn">Turn camera on</button>
-          <button class="btn secondary" type="button" id="camOff" disabled>Turn camera off</button>
-        </div>
-        <p class="status" id="camMsg" aria-live="polite"></p>
-        <p class="small">The camera preview is real — it runs on your own device, in your browser, and nothing is recorded or sent anywhere. <b style="color:var(--text)">Live HIIYAH calling between members and admins connects when the HIIYAH telecom partner service is attached</b> — that connection does not exist yet, so calls are not faked here. Text talk above works now, in-session.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ SCHOLARSHIP & ACADEMY ============ -->
-  <section id="scholarship" class="page-view" data-page="scholarship">
-    <div class="sec-head"><h2>Scholarship &amp; the Academy</h2><span class="tag">Scholarship program</span></div>
-    <p class="sec-intro">God's Eye carries the scholarship program and the school behind it. This page explains the program, what it offers, and how the award works. The application is on its own Apply page and is working; the detailed test instructions will be posted in the space marked on this page when they are available.</p>
-
-    <div class="grid3">
-      <div class="card">
-        <h3>The School Being Built</h3>
-        <p>A school is being built on home ground in <b style="color:var(--text)">Fort Valley, Georgia</b> — part of the same build as the Factory and the Excalibur Line, with the Line's route running Fort Valley → School → Factory → Sky Hub.</p>
-        <p>The God's Eye scholarship is how students get in on it: apply here, take the test, and the award helps carry you through the program.</p>
-      </div>
-      <div class="card">
-        <h3>The Academy &amp; Certification</h3>
-        <p>Through the Academy, people <b style="color:var(--text)">get certified — and once certified, they can certify others</b>. Certification is a chain: each person who earns it can bring the next person up to the same standard.</p>
-        <p>Scholarship recipients enter that chain through the Academy program tied to the school being built.</p>
-      </div>
-      <div class="card">
-        <h3>The Excalibur Test</h3>
-        <p>The way in is the <b style="color:var(--text)">God's Eye test — the Excalibur test</b>. The test is about the device: <b style="color:var(--text)">scholarships are awarded to people who can activate the device with their left hand or their right hand</b>.</p>
-        <p>The device doesn't work for everybody — that's the test. If you can activate it, left or right, you qualify for the award.</p>
-      </div>
-    </div>
-
-    <div class="card" style="margin-top:14px">
-      <h3>How it works</h3>
-      <ol class="steps">
-        <li><b>Apply on this app</b> — fill in the application on the Apply page. It takes two minutes.</li>
-        <li><b>Accept the Member Agreement</b> — the test-fee terms are presented in the Member Agreement at sign-up, before your application proceeds. The fee is paid in Bitcoin through FinSwap, from your own real Bitcoin wallet — worldwide.</li>
-        <li><b>Take the Excalibur test</b> — activate the device with your left hand or your right hand. Detailed test instructions will be posted in the space marked on this page — the application flow is ready for them now.</li>
-        <li><b>The scholarship</b> — awarded to applicants who can activate the device. Awards are decided by administration in the Back Office, where every application lands.</li>
-      </ol>
-      <div class="btn-row"><a class="btn" href="#/apply">Open the scholarship application</a></div>
-      <div class="note-box"><strong>Detailed Excalibur test information:</strong> the full test instructions (device, procedure, scheduling) will be posted here when they are available. Only what is stated on this page is part of the test information so far — nothing further has been added.</div>
-    </div>
-  </section>
-
-  <!-- ============ APPLY ============ -->
-  <section id="apply" class="page-view" data-page="apply">
-    <div class="sec-head"><h2>Apply — Scholarship</h2><span class="tag">Working application</span></div>
-    <p class="sec-intro">Fill it in, accept the <strong>Member Agreement</strong> (the test-fee terms are presented there, at sign-up), review your payment slip, log your fee payment, and submit. Your application gets a number, a copy you can download and keep, and a place in the administrator's review queue in the Back Office.</p>
-
-    <div class="card" style="margin-bottom:14px">
-      <h3>First — accept the Member Agreement <span class="pill wait">Required</span></h3>
-      <p>The money terms — the test fee and the scholarship terms — are presented in the Member Agreement at sign-up, not on the public pages. Your fee slip and your application stay locked until the agreement is accepted on this device.</p>
-      <div class="btn-row"><a class="btn" href="#/agreement">Open the Member Agreement →</a></div>
-      <p class="status" id="geAgrStateApply" aria-live="polite"></p>
-    </div>
-
-    <div class="card">
-      <form id="appForm" autocomplete="off">
-        <div class="grid">
-          <div>
-            <label for="apName">Full name</label>
-            <input type="text" id="apName" placeholder="Your full name" required />
-          </div>
-          <div>
-            <label for="apEmail">Email</label>
-            <input type="email" id="apEmail" placeholder="you@example.com" required />
-          </div>
-        </div>
-        <div class="grid">
-          <div>
-            <label for="apCity">City &amp; state (or country)</label>
-            <input type="text" id="apCity" placeholder="e.g. Fort Valley, GA" required />
-          </div>
-          <div>
-            <label for="apHand">Which hand will you take the test with?</label>
-            <select id="apHand" required>
-              <option value="">Choose…</option>
-              <option>Left hand</option>
-              <option>Right hand</option>
-              <option>I'll try both — left and right</option>
-            </select>
-          </div>
-        </div>
-        <label for="apCert">Certification path you're applying toward</label>
-        <select id="apCert">
-          <option>Academy certification — get certified, then certify others</option>
-          <option>The school being built — student entry</option>
-          <option>Not sure yet — advise me</option>
-        </select>
-        <label for="apWhy">Why are you applying? (a few lines)</label>
-        <textarea id="apWhy" placeholder="Tell administration why this scholarship, and what you'll do with the certification" required></textarea>
-
-        <h3 style="margin-top:20px">Step 2 — the test fee, in Bitcoin <span class="pill demo">Real payment · Worldwide</span></h3>
-        <p>Your slip is generated when you press the button — after you have accepted the Member Agreement, which states the fee amount. The slip is payable in Bitcoin, routed through FinSwap — <b style="color:var(--text)">pay from your own real Bitcoin wallet</b>. Pay in FinSwap, then log your transaction ID below so administration can match your fee to your application.</p>
-        <div class="btn-row">
-          <button class="btn secondary" type="button" id="slipBtn">Generate my fee slip</button>
-        </div>
-        <div class="output" id="slipOut" aria-live="polite"></div>
-        <label for="apTx">Bitcoin transaction ID for your test fee (from FinSwap / your wallet)</label>
-        <input type="text" id="apTx" placeholder="Paste the transaction ID after you pay — or leave blank and submit as fee-pending" />
-        <p class="field-help">Submitting without a transaction ID is fine — your application is logged as “Fee pending” and administration can see that status in the Back Office.</p>
-
-        <div class="btn-row">
-          <button class="btn" type="submit">Submit scholarship application</button>
-          <button class="btn secondary" type="button" id="appCopy" disabled>Copy my application</button>
-          <button class="btn secondary" type="button" id="appDownload" disabled>Download my application (.txt)</button>
-        </div>
-        <p class="status" id="appMsg" aria-live="polite"></p>
-      </form>
-      <div class="output" id="appOut" aria-live="polite"></div>
-    </div>
-  </section>
-
-  <!-- ============ MEMBER AGREEMENT (sign-up only: money terms live here, not on public pages) ============ -->
-  <section id="agreement" class="page-view" data-page="agreement">
-    <div class="sec-head"><h2>Member Agreement</h2><span class="tag">Presented at sign-up</span></div>
-    <p class="sec-intro">This agreement is presented at sign-up for PMI God's Eye membership and the God's Eye scholarship program. It carries the program's money terms — which are stated here, not on the app's public pages. <strong>Acceptance (checkbox + your typed name) is required before an account can be created and before a scholarship application or fee slip can proceed.</strong></p>
-    <div class="card">
-      <h3>Member agreement terms</h3>
-      <div class="kv"><span class="k">God's Eye test fee</span><span class="v">$50, payable in Bitcoin through FinSwap, from your own real Bitcoin wallet</span></div>
-      <div class="kv"><span class="k">Scholarship award</span><span class="v">$20,000 scholarship, awarded to applicants who can activate the God's Eye device with their left hand or their right hand</span></div>
-      <div class="kv"><span class="k">Award decisions</span><span class="v">Decided by administration in the Back Office; every application lands in the admin review queue</span></div>
-      <p style="margin-top:12px;color:var(--muted)">Program description: God's Eye is the interactive member app of PMI — the World View, the member Video Library, HIIYAH member-to-administrator talk, the Academy certification chain (get certified, then certify others), and the scholarship program tied to the school being built in Fort Valley, Georgia. The way in is the God's Eye test — the Excalibur test: activate the device with your left hand or your right hand. Submitting an application without a fee transaction ID logs it as fee-pending for administration.</p>
-      <label for="geAgrName">Type your full name to accept</label>
-      <input type="text" id="geAgrName" placeholder="Your full name" autocomplete="name" />
-      <label style="display:flex;gap:9px;align-items:flex-start;font-weight:600"><input type="checkbox" id="geAgrCheck" style="width:auto;margin-top:4px" /> <span>I have read the Member Agreement terms above and I accept them.</span></label>
-      <div class="btn-row"><button class="btn" type="button" id="geAgrBtn">Accept the Member Agreement</button></div>
-      <p class="status" id="geAgrStatus" aria-live="polite"></p>
-      <p class="small" style="color:var(--faint)">Honesty label: acceptance is recorded on this device only (browser local storage) — nothing is sent to a server in this demo, and the record does not carry across devices. Accounts, applications, and messages in this demo run in this session only.</p>
-      <div class="btn-row"><a class="btn secondary" href="#/membership">Go to Membership &amp; Sign Up →</a> <a class="btn secondary" href="#/apply">Go to the Scholarship Application →</a></div>
-    </div>
-  </section>
-
-  <!-- ============ BACK OFFICE ============ -->
-  <section id="backoffice" class="page-view" data-page="backoffice">
-    <div class="sec-head"><h2>Back Office</h2><span class="tag">Administration · Separate admin login</span></div>
-    <p class="sec-intro">The administration side of God's Eye — <strong>its own door, its own login, its own access</strong>. Members never see this side. Sign in as administrator on the Membership page (demo: <code style="color:var(--gold-bright)">admin@demo.local</code> / <code style="color:var(--gold-bright)">AdminDemo2027</code>) and the office opens: scholarship decisions, video review, the HIIYAH inbox, the member list, and admin invites.</p>
-
-    <div class="card" id="officeLocked">
-      <h3>Back Office is locked <span class="pill stub">Admin only</span></h3>
-      <p>You're not signed in as an administrator. Use the Administrator Login on the Membership page — a member login will not open this office.</p>
-      <div class="btn-row"><button class="btn" type="button" data-route="membership">Go to Administrator Login</button></div>
-    </div>
-
-    <div id="officeOpen" class="hidden">
-      <div class="stat-grid" style="margin-bottom:14px">
-        <div class="stat"><div class="n" id="stMembers">0</div><div class="l">Members this session</div></div>
-        <div class="stat"><div class="n" id="stApps">0</div><div class="l">Scholarship applications</div></div>
-        <div class="stat"><div class="n" id="stVideos">0</div><div class="l">Videos in library</div></div>
-        <div class="stat"><div class="n" id="stMsgs">0</div><div class="l">HIIYAH messages</div></div>
-      </div>
-
-      <div class="card" style="margin-bottom:14px">
-        <h3>Scholarship applications <span class="pill wait" id="appsPill">0 waiting</span></h3>
-        <p>Every application from the Apply page lands here. Award = the applicant moves to the Excalibur test list for the $20,000 scholarship. Decisions are recorded for this session.</p>
-        <div id="adminApps"></div>
-        <div id="adminAppsLog"></div>
-      </div>
-
-      <div class="card" style="margin-bottom:14px">
-        <h3>HIIYAH inbox — member messages <span class="pill wait" id="inboxPill">0 unread</span></h3>
-        <p>Messages members sent from their accounts through HIIYAH. Reply here and the answer appears in that member's conversation thread on the HIIYAH page of this app.</p>
-        <div class="chat-log" id="adminChatLog" style="max-height:260px"></div>
-        <form id="adminChatForm" autocomplete="off" style="margin-top:12px">
-          <label for="adminChatInput">Reply as Administration (via HIIYAH)</label>
-          <textarea id="adminChatInput" placeholder="Reply to your members…" required></textarea>
-          <div class="btn-row"><button class="btn" type="submit">Send reply via HIIYAH</button></div>
-          <p class="status" id="adminChatMsg" aria-live="polite"></p>
-        </form>
-      </div>
-
-      <div class="grid">
-        <div class="card">
-          <h3>Video review</h3>
-          <p>Feature a video at the top of the library, or remove one. Every member-added video passes through here.</p>
-          <div id="adminVideos"></div>
-        </div>
-        <div class="card">
-          <h3>Members this session</h3>
-          <div id="adminMembers"></div>
-        </div>
-      </div>
-
-      <div class="card" style="margin-top:14px">
-        <h3>Admin invites — every administrator is individually approved</h3>
-        <p>Enter the approved person's name and email, generate the invite, and copy the invite message to send them yourself. In this demo the invite works on this page for this session — a live emailed invite arrives when the real account system connects.</p>
-        <form id="inviteForm" autocomplete="off">
-          <div class="grid">
-            <div>
-              <label for="invName">Approved person's name</label>
-              <input type="text" id="invName" placeholder="Full name" required />
-            </div>
-            <div>
-              <label for="invEmail">Their email</label>
-              <input type="email" id="invEmail" placeholder="them@example.com" required />
-            </div>
-          </div>
-          <div class="btn-row">
-            <button class="btn" type="submit">Generate invite</button>
-            <button class="btn secondary" type="button" id="invCopy" disabled>Copy invite message</button>
-          </div>
-          <p class="status" id="invMsg" aria-live="polite"></p>
-        </form>
-        <div class="output" id="invOut"></div>
-        <div class="btn-row"><button class="btn danger" type="button" id="adminOut">Sign out of Back Office</button></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ CONNECTIONS ============ -->
-  <section id="connected" class="page-view" data-page="connected">
-    <div class="sec-head"><h2>Connections</h2><span class="tag">Optional links</span></div>
-    <p class="sec-intro">This page is here for anyone who goes looking for it. It holds the links out of God's Eye — to a wallet, to the other apps in the family, and to social media. Nothing on this page is required to use God's Eye: the World View, the Video Library, membership, the scholarship, and the Back Office all work without any of it.</p>
-
-    <div class="card" style="margin-bottom:14px">
-      <h3>Wallet</h3>
-      <p>God's Eye does not hold a wallet and never asks for a seed phrase or a private key. The one payment in this app — the Bitcoin test fee described in the <a href="#/agreement">Member Agreement</a> — is paid from your own Bitcoin wallet through FinSwap, on the <a href="#/apply">Apply page</a>.</p>
-      <div class="btn-row">
-        <a class="btn secondary" href="https://energysc.org" target="_blank" rel="noopener">FinSwap — where the test fee is paid</a>
-      </div>
-      <p class="small" style="margin-top:10px">Demo note: the fee payment is demo-labeled in this session until a live FinSwap / Bitcoin payment integration is connected.</p>
-    </div>
-
-    <div class="card" style="margin-bottom:14px">
-      <h3>The other apps in the family</h3>
-      <p>God's Eye is one of five apps from the same family. If you want them, they are here:</p>
-      <div class="kv"><span class="k">Excalibur Line — excaliburline.token</span><span class="v"><a href="https://champlainflyer.com" target="_blank" rel="noopener">Open Excalibur Line</a></span></div>
-      <div class="kv"><span class="k">FinSwap — finswap.token</span><span class="v"><a href="https://energysc.org" target="_blank" rel="noopener">Open FinSwap</a></span></div>
-      <div class="kv"><span class="k">HIIYAH — member-to-administrator talk</span><span class="v"><a href="#/hiyah">Open the HIIYAH Talk page</a></span></div>
-      <div class="kv"><span class="k">Dominion Network — dominionnetwork.metaverse</span><span class="v">No public address is published for it yet</span></div>
-      <div class="kv"><span class="k">Clear Magic Mall — the family marketplace</span><span class="v"><a href="https://emperorjayel-ops.github.io/clear-magic-mall/" target="_blank" rel="noopener">Open Clear Magic Mall</a></span></div>
-    </div>
-
-    <div class="card">
-      <h3>Social media</h3>
-      <p>No social media profiles for PMI God's Eye are published yet, so there is nothing to connect here. When profiles are published, their links will be listed on this page — and nowhere else in the app.</p>
-    </div>
-  </section>
-
-  <!-- ============ OPEN SOURCE ============ -->
-  <section id="opensource" class="page-view" data-page="opensource">
-    <div class="sec-head"><h2>GitHub &amp; Open Source</h2><span class="tag">What was pulled, what powers this</span></div>
-    <p class="sec-intro">God's Eye is built from the <strong>Gods-Eye-2 project on GitHub</strong> and runs on <strong>proven open-source code</strong>, which is what makes this app interactive instead of static. This page explains what the app is built from and what powers each feature — checked against the repos, not guessed.</p>
-    <div class="grid">
-      <div class="card">
-        <h3>Pulled from Jay's GitHub — Gods-Eye-2</h3>
-        <p><a href="https://github.com/emperorjayel-ops/Gods-Eye-2" target="_blank" rel="noopener">github.com/emperorjayel-ops/Gods-Eye-2</a></p>
-        <p>The repo (checked 2026-11-23). What is in it today: the <b style="color:var(--text)">HIIYAH eSIM app</b> codebase (<code>hiiyah-esim-app/</code> — a store-ready telecom app built on open-source eSIM code), the repo README, and the Broker credit file. That HIIYAH codebase is why HIIYAH is the talk layer in this app: the Gods-Eye-2 repo carries that telecom code inside it.</p>
-        <p class="small">The repo's own honesty note travels with it: an app alone does not provision real eSIM profiles — that takes a carrier / white-label partner with a GSMA-certified SM-DP+ server. Same rule is honored in the HIIYAH section above.</p>
-      </div>
-      <div class="card">
-        <h3>Open-source code working in this page</h3>
-        <div class="kv"><span class="k">Leaflet 1.9.4 (BSD-2-Clause)</span><span class="v">The interactive World View map</span></div>
-        <div class="kv"><span class="k">OpenStreetMap (ODbL)</span><span class="v">Live map data under the Eye</span></div>
-        <div class="kv"><span class="k">Web Crypto — SHA-256 (browser standard)</span><span class="v">Password hashing for both login doors</span></div>
-        <div class="kv"><span class="k">getUserMedia / MediaDevices (browser standard)</span><span class="v">The real HIIYAH camera preview</span></div>
-        <div class="kv"><span class="k">God's Eye View — reference</span><span class="v"><a href="https://github.com/bilawalsidhu/gods-eye-view" target="_blank" rel="noopener">bilawalsidhu/gods-eye-view</a> — the open-source “God's Eye View” globe project this view is modeled on</span></div>
-        <div class="kv"><span class="k">OpenEUICC / EasyEUICC (GPLv3) — in Gods-Eye-2</span><span class="v">The eSIM LPA code inside the Gods-Eye-2 repo</span></div>
-        <p class="small" style="margin-top:10px">Every feature above runs in this page right now — map, video adding and playback, member/admin accounts, HIIYAH text talk, scholarship application, and the back office queues. What is <b style="color:var(--text)">not</b> claimed: live HIIYAH calling and live Bitcoin payment — both wait on real service connections and are labeled where they appear.</p>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============ INSTALL ============ -->
-  <section id="install" class="page-view" data-page="install">
-    <div class="sec-head"><h2>Install PMI God's Eye</h2><span class="tag">On your phone today</span></div>
-    <div class="card">
-      <p>PMI God's Eye installs straight from the web today — no store account needed. Add it to your home screen and it gets its own icon and opens full-screen, like a store app. This installs the PMI God's Eye web app today; the Apple App Store listing comes later.</p>
-      <div class="ops-install-card" data-platform="ios">
-        <h3>iPhone &amp; iPad — use Safari</h3>
-        <ol>
-          <li>Open this page in <b>Safari</b> (this step only works in Safari).</li>
-          <li>Tap the <b>Share</b> button — the square with an arrow pointing up.</li>
-          <li>Scroll the share sheet and tap <b>“Add to Home Screen.”</b></li>
-          <li>Tap <b>Add</b> in the top-right corner.</li>
-        </ol>
-        <p>Done — the PMI God's Eye icon now sits on your home screen. Tap it any time and PMI God's Eye opens full-screen, just like an app from the store.</p>
-      </div>
-      <div class="ops-install-card" data-platform="android">
-        <h3>Android — use Chrome</h3>
-        <p><button type="button" class="ops-install-btn">Install PMI God's Eye</button></p>
-        <p class="ops-install-hint" hidden>If no install prompt appears, use the Chrome menu steps below — they do the same job.</p>
-        <ol>
-          <li>Open this page in <b>Chrome</b>.</li>
-          <li>Tap the <b>⋮ menu</b> in the top-right corner.</li>
-          <li>Tap <b>“Install app”</b> (or “Add to Home screen”), then confirm <b>Install</b>.</li>
-        </ol>
-        <p>Or get the Android app from the store: <a href="https://play.google.com/store/apps/details?id=com.omnipresentsolutions.godseye" target="_blank" rel="noopener">Open PMI God's Eye on Google Play</a>.</p>
-      </div>
-      <p class="ops-install-note">Honest note: this installs the PMI God's Eye web app today. The Apple App Store listing is not live yet — when it is, this page will link to it.</p>
-    </div>
-  </section>
-
-  <!-- ============ REPORT ============ -->
-  <section id="report" class="page-view" data-page="report">
-    <div class="sec-head"><h2>Report a Problem</h2><span class="tag">Reviewed before any change</span></div>
-    <div class="card">
-      <p>Something broken in God's Eye? Write it here. Your report is prepared as an email to <b style="color:var(--text)">goddessai@muse.ai</b> and also queued in the Back Office, where reports are reviewed before anything changes.</p>
-      <form id="reportForm" autocomplete="off">
-        <label for="repWhere">Where is the problem?</label>
-        <select id="repWhere">
-          <option>World View map</option>
-          <option>Video Library</option>
-          <option>Membership / Login</option>
-          <option>HIIYAH talk</option>
-          <option>Scholarship application</option>
-          <option>Back Office</option>
-          <option>Somewhere else</option>
-        </select>
-        <label for="repText">What happened?</label>
-        <textarea id="repText" placeholder="Describe the problem" required></textarea>
-        <div class="btn-row">
-          <button class="btn" type="submit">Prepare report email</button>
-          <a class="btn secondary hidden" id="repMail" href="mailto:goddessai@muse.ai" target="_blank" rel="noopener">Open the email to goddessai@muse.ai</a>
-        </div>
-        <p class="status" id="repMsg" aria-live="polite"></p>
-      </form>
-    </div>
-  </section>
-
   <footer>
     <nav class="foot-index" aria-label="Footer index">
-      <a href="#/home">Home</a> ·
-      <a href="#/worldview">World View</a> ·
-      <a href="#/videos">Video Library</a> ·
-      <a href="#/membership">Membership &amp; Logins</a> ·
-      <a href="#/hiyah">HIIYAH Talk</a> ·
-      <a href="#/scholarship">Scholarship</a> ·
-      <a href="#/apply">Apply</a> ·
-      <a href="#/backoffice">Back Office</a> ·
-      <a href="#/opensource">Open Source</a> ·
-      <a href="#/report">Report a Problem</a> ·
-      <a href="#/connected">Connections</a>
+      <a href="index.html">Home</a> ·
+      <a href="worldview.html">World View</a> ·
+      <a href="videos.html">Video Library</a> ·
+      <a href="membership.html">Membership &amp; Logins</a> ·
+      <a href="hiyah.html">HIIYAH Talk</a> ·
+      <a href="scholarship.html">Scholarship</a> ·
+      <a href="apply.html">Apply</a> ·
+      <a href="backoffice.html">Back Office</a> ·
+      <a href="opensource.html">Open Source</a> ·
+      <a href="report.html">Report a Problem</a> ·
+      <a href="connected.html">Connections</a>
     </nav>
     <p class="credit">Created by OPS' Broker · Shared by OPS' Broker</p>
     <p>PMI God's Eye · pmigodseye.genesis · Signed: Broker AI</p>
@@ -850,12 +457,11 @@
 </div>
 
 <button type="button" id="backToTop" class="back-to-top" aria-label="Back to top">↑ Back to top</button>
-
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
 (function(){
 "use strict";
-function $(id){return document.getElementById(id);}
+var DUMMY=document.createElement("div");
+function $(id){return document.getElementById(id)||DUMMY;}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
 function nowTime(){var d=new Date();return d.toLocaleTimeString([], {hour:"numeric",minute:"2-digit"});}
 function setStatus(id,msg,err){var el=$(id);if(!el)return;el.textContent=msg||"";el.className="status"+(err?" err":"");}
@@ -890,42 +496,32 @@ Promise.all([hashPass(DEMO_MEMBER.pass), hashPass(DEMO_ADMIN.pass)]).then(functi
   renderAdminMembers();
 });
 
-/* ---------- Page router (hash routes switch whole pages, never scroll) ---------- */
+/* ---------- Page router (each section is its own page) ---------- */
 var PAGES=[];
 Array.prototype.forEach.call(document.querySelectorAll("[data-page]"),function(el){ PAGES.push(el.getAttribute("data-page")); });
+var CUR=(document.querySelector("[data-page]")||{}).getAttribute ? document.querySelector("[data-page]").getAttribute("data-page") : "home";
+function pageFile(n){ return n==="home"? "index.html" : n+".html"; }
+function goToPage(name){ if(name===CUR){ window.scrollTo(0,0); return; } location.href=pageFile(name); }
+function routeFromHash(){ return CUR; }
 var mapInited=false;
-function goToPage(name){
-  if(("#/"+name)===location.hash){ showPage(name); }
-  else{ location.hash="#/"+name; }
-}
-function routeFromHash(){
-  var h=location.hash||"";
-  if(h.indexOf("#/")===0){ var n=h.slice(2).split("/")[0]; return PAGES.indexOf(n)>-1? n : "home"; }
-  if(h.charAt(0)==="#" && PAGES.indexOf(h.slice(1))>-1){ return h.slice(1); }
-  return "home";
-}
 function showPage(name){
-  if(PAGES.indexOf(name)<0) name="home";
+  if(name!==CUR){ location.href=pageFile(name); return; }
   Array.prototype.forEach.call(document.querySelectorAll("[data-page]"),function(el){
-    el.classList.toggle("active", el.getAttribute("data-page")===name);
-  });
-  Array.prototype.forEach.call(document.querySelectorAll('a[href^="#/"]'),function(a){
-    a.classList.toggle("active", a.getAttribute("href")==="#/"+name);
+    el.classList.toggle("active", el.getAttribute("data-page")===CUR);
   });
   window.scrollTo(0,0);
-  if(name==="worldview"){
+  if(CUR==="worldview"){
     if(!mapInited){ mapInited=true; initMap(); }
     else if(map){ setTimeout(function(){ map.invalidateSize(); },60); }
   }
 }
-window.addEventListener("hashchange",function(){ showPage(routeFromHash()); });
 Array.prototype.forEach.call(document.querySelectorAll("[data-route]"),function(b){
   b.addEventListener("click",function(){ goToPage(b.getAttribute("data-route")); });
 });
 /* A Home link at the top of every page except Home itself */
 Array.prototype.forEach.call(document.querySelectorAll("section[data-page]"),function(sec){
   var a=document.createElement("a");
-  a.className="page-home-link"; a.href="#/home"; a.textContent="← PMI God's Eye — Home";
+  a.className="page-home-link"; a.href="index.html"; a.textContent="← PMI God's Eye — Home";
   sec.insertBefore(a, sec.firstChild);
 });
 /* Back-to-top: the only scroll control in the app — appears after scrolling down */
@@ -1364,7 +960,6 @@ renderVideos(); renderChat(); renderAdminApps(); updateStats();
 showPage(routeFromHash());
 })();
 </script>
-
 <script>
 (function(){
   var deferredPrompt=null;
