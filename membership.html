@@ -54,11 +54,11 @@
   .side-nav a:hover,.side-nav a:focus{color:#0a0d13;background:var(--gold)}
   .side-note{font-size:.8rem;color:var(--faint);border:1px dashed var(--line-gold);border-radius:10px;padding:10px;margin-top:14px}
   main{flex:1 1 auto;min-width:0}
-  .wrap{max-width:960px;margin:0 auto;padding:0 18px 56px}
+  .wrap{max-width:960px;margin:0 auto;padding:0 16px 32px}
   @media(max-width:900px){
     .layout{flex-direction:column}
     aside.sidebar{position:static;width:100%;flex:none;max-height:none;border-right:none;border-bottom:1px solid var(--line)}
-    .side-nav{display:flex;flex-wrap:wrap;gap:4px}
+    .side-nav{display:flex;flex-wrap:nowrap;gap:4px;overflow-x:auto;white-space:nowrap}.side-nav a{flex:0 0 auto
   }
   header.hero{padding:34px 0 8px}
   .eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
